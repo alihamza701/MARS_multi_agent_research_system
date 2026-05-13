@@ -1,0 +1,19 @@
+# Environment 
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Reports
+output/*.md
+
+# IDEs
+.vscode/
+.idea/
+*.swp
